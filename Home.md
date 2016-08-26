@@ -1,4 +1,6 @@
 Welcome to the PowerBI wiki!
+
+
 Rank
 RANKX(all(source[Brand]),[Total Qty])
 Rank by Brand
